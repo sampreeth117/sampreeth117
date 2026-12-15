@@ -34,7 +34,7 @@
 
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **🖥️ RAG Portfolio & Terminal OS** | Dual-mode portfolio (Interactive CLI Terminal + Tabbed GUI) with Gemini RAG, Google Sheets live sync & typing SFX | `React` `FastAPI` `Gemini` `Vercel` | [Repo](https://github.com/sampreeth117/portfolio-terminal) |
+| **🖥️ RAG Portfolio & Terminal OS** | Dual-mode portfolio (Interactive CLI Terminal + Tabbed GUI) with Gemini RAG, Google Sheets live sync & typing SFX | `React` `FastAPI` `Gemini` `Vercel` | [Repo](https://github.com/sampreeth117/portfolio-terminal) | · [Live Demo](https://sampreeth-m.vercel.app/) |
 | **📦 Inventory Management System** | Multi-role Flask & SQLite warehouse app with 15-min ephemeral sandboxes, RBAC, opaque tokens & atomic stock flow | `Python` `Flask` `SQLite` `RBAC` | [Repo](https://github.com/sampreeth117/inventory-management-system) · [Live Demo](https://inventory-flow-sampreeth.vercel.app/) |
 | **🛡️ Cyberbullying Detection ML** | 6-class NLP classifier benchmarking 5 models (Linear SVC top performer) with 3-tab Streamlit UI & batch CSV export | `Python` `Scikit-Learn` `TF-IDF` `Streamlit` | [Repo](https://github.com/sampreeth117/cyberbullying-detection) |
 
