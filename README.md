@@ -1,13 +1,16 @@
 <div align="center">
 
 <!-- Animated Typing Hero -->
-<a href="https://github.com/sampreeth117">
+<a href="https://sampreeth-m.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=900&color=A3E635&background=06070B00&center=true&vCenter=true&width=780&lines=Hey!+I'm+Sampreeth+M+%E2%9A%A1;Associate+Software+Engineer+%40+CGI;Core+Java+%C2%B7+Python+%C2%B7+Odoo+%C2%B7+React+%C2%B7+AI%2FRAG;Building+clean+systems+%26+curious+side+projects" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <!-- Quick Action Badges -->
+<a href="https://sampreeth-m.vercel.app/">
+  <img src="https://img.shields.io/badge/Live_Portfolio-A3E635?style=for-the-badge&logo=vercel&logoColor=06070B" alt="Live Portfolio" />
+</a>
 <a href="https://www.linkedin.com/in/karnasam">
   <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
@@ -34,7 +37,7 @@
 
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **🖥️ RAG Portfolio & Terminal OS** | Dual-mode portfolio (Interactive CLI Terminal + Tabbed GUI) with Gemini RAG, Google Sheets live sync & typing SFX | `React` `FastAPI` `Gemini` `Vercel` | [Repo](https://github.com/sampreeth117/portfolio-terminal) |[Live Demo](https://sampreeth-m.vercel.app/) |
+| **🖥️ RAG Portfolio & Terminal OS** | Dual-mode portfolio (Interactive CLI Terminal + Tabbed GUI) with Gemini RAG, Google Sheets live sync & typing SFX | `React` `FastAPI` `Gemini` `Vercel` | [Repo](https://github.com/sampreeth117/portfolio-terminal) · [Live Demo](https://sampreeth-m.vercel.app/) |
 | **📦 Inventory Management System** | Multi-role Flask & SQLite warehouse app with 15-min ephemeral sandboxes, RBAC, opaque tokens & atomic stock flow | `Python` `Flask` `SQLite` `RBAC` | [Repo](https://github.com/sampreeth117/inventory-management-system) · [Live Demo](https://inventory-flow-sampreeth.vercel.app/) |
 | **🛡️ Cyberbullying Detection ML** | 6-class NLP classifier benchmarking 5 models (Linear SVC top performer) with 3-tab Streamlit UI & batch CSV export | `Python` `Scikit-Learn` `TF-IDF` `Streamlit` | [Repo](https://github.com/sampreeth117/cyberbullying-detection) |
 
