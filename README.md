@@ -26,7 +26,7 @@
 ### ⚡ About Me
 
 - 💼 **Currently:** Associate Software Engineer at **CGI** *(Bengaluru, India)*
-- 🎓 **Background:** B.E. in Computer Science & Engineering (`7.20 CGPA`)
+- 🎓 **Background:** B.E. in Computer Science & Engineering
 - 🛠️ **Day-to-Day:** Enterprise software delivery with **Core Java, Odoo, Jira Service Desk**, and full-stack web apps
 - 🤖 **Exploring:** Applied **AI, RAG pipelines, FastAPI, and modern React interfaces**
 - 💬 **Fun Fact:** My portfolio is an interactive **AI-powered CLI terminal** — ask it anything about my work!
